@@ -22,9 +22,9 @@ const SURPRISE_CONFIG = {
   },
 
   // Secret password settings (comparison is case-insensitive and trimmed)
-  password: "Mouna",
+  password: "Mounaa",
   passwordPrompt: "What do you call ur favorite person?",
-  passwordHint: "Hint:  what do you call me cutely. 💖",
+  passwordHint: "Hint:  what is my name on your instagram. 💖",
 
   // Set to a future ISO date/time to display the live countdown timer,
   // or a past/today date to show the "Today Is Your Special Day!" banner.
@@ -94,13 +94,15 @@ const SURPRISE_CONFIG = {
   letter: {
     salutation: "Happy Birthday Nanaa! 🥹❤️🎂",
     paragraphs: [
-      "On your special day, I wish you all the happiness, love, success, and beautiful moments life has to offer. May every day of your life be filled with new hopes, endless opportunities, and countless reasons to smile. May all your dreams turn into reality, and may you achieve everything you've ever wished for.",
-      "I hope this year brings you more strength, confidence, peace, and unforgettable memories. No matter how many birthdays pass, I wish to see you happy, healthy, and smiling always. Never stop chasing your dreams, because you deserve the very best in life.",
-      "Stay blessed, keep smiling, and enjoy every little moment. May God always guide you, protect you, and bless you with everything your heart desires.",
-      "Once again, Happiest Birthday, Bava! ❤️🫂 May your life always be as beautiful and special as you are! 🎉🎂"
+      "Happy Birthday Nanaa...! 🥹❤️",
+      "Nuvvu naa life lo chala special. Nee life lo ee year happiness, success, peace, and endless blessings tho nindipovali. Nuvvu korukunna prathi dream nijam avvali, nee face meedha smile eppudu alane undali.",
+      "Nanaa, life lo enni ups and downs vachina, elaanti situation vachina, nee cheyyi eppatiki vadhalanu. Nee happiness lo neetho navvuthanu, nee kastallo nee pakkana nilabadathanu. I promise, whatever happens, I'll always be with you. ❤️",
+      "I give you love, support, and care, and I hope to receive the same love, support, care, and understanding from you. I promise to take care of you and our family with all my heart and love. ❤️ Together, let's achieve our dreams, grow, succeed, and build a beautiful future.",
+      "Bava, I'll be yours forever. Will you be mine forever? 🥹❤️",
+      "One promise from me: No matter how difficult life gets, I'll never leave your hand. I want You for my entire life."
     ],
-    emphasizedParagraphs: [3],
-    closing: "",
+    emphasizedParagraphs: [4],
+    closing: "Love you so much, Nanaa! 🫂❤️ Once again, Happy Birthday, my love! May all your wishes come true. ❤️",
     signature: ""
   },
 
