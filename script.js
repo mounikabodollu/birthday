@@ -11,7 +11,7 @@
  * --------------------------------------------------------------------------
  */
 const SURPRISE_CONFIG = {
-  recipientName: "My Love",
+  recipientName: "For You",
   senderName: "Forever Yours ❤️",
 
   quizEmail: {
@@ -47,8 +47,8 @@ const SURPRISE_CONFIG = {
   // Section 4: Vertical Memories Timeline
   timeline: [
     {
-    
-      imagePosition: "center 20%",
+      imagePosition: "center 38%",
+      imageFit: "contain",
       caption:
         "I remember feeling a little nervous before sitting down — and within five minutes of your laugh, it felt like I had known you my whole life.",
       image: "assets/images/personal-1.png"
@@ -61,8 +61,7 @@ const SURPRISE_CONFIG = {
       image: "assets/images/personal-2.png"
     },
     {
-     
-      imagePosition: "center 48%",
+      imagePosition: "center 35%",
       caption:
         "We sprinted two blocks under one tiny umbrella, completely soaked and laughing so hard we couldn't even order our hot cocoa properly!",
       image: "assets/images/personal-4.png"
@@ -125,8 +124,8 @@ const SURPRISE_CONFIG = {
       question: "What is the one nickname you secretly love calling me?",
       options: [
         "Amma❤️",
-        "Bangarammm..!🥰",
-        "potti💗",
+        "Mouna🥰",
+        "Mouni🥰",
         "Mardhal🥰"
       ]
     },
@@ -289,7 +288,7 @@ const els = {
    ========================================================================== */
 function hydratePersonalizedContent() {
   document.title = `Happy Birthday, ${SURPRISE_CONFIG.recipientName}! 🎂💖`;
-  els.navTitle.textContent = `For ${SURPRISE_CONFIG.recipientName}`;
+  els.navTitle.textContent = SURPRISE_CONFIG.recipientName;
   els.birthdayPersonName.textContent = SURPRISE_CONFIG.recipientName;
   els.heroSubtitle.textContent = SURPRISE_CONFIG.heroSubtitle;
   els.candleWishText.textContent = SURPRISE_CONFIG.candleWish;
@@ -948,6 +947,7 @@ function renderTimeline() {
 
     const photo = row.querySelector(".timeline-photo");
     if (item.imagePosition) photo.style.objectPosition = item.imagePosition;
+    if (item.imageFit) photo.style.objectFit = item.imageFit;
     photo.setAttribute("role", "button");
     photo.setAttribute("tabindex", "0");
     photo.setAttribute("aria-label", `View photo: ${title}`);
