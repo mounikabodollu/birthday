@@ -92,17 +92,12 @@ const SURPRISE_CONFIG = {
 
   // Section 5: Special Birthday Letter (Typewriter Reveal)
   letter: {
-    salutation: "Happy Birthday Nanaa! 🥹❤️🎂",
+    salutation: "Happy Birthday, Nanaa! ❤️",
     paragraphs: [
-      "Happy Birthday Nanaa...! 🥹❤️",
-      "Nuvvu naa life lo chala special. Nee life lo ee year happiness, success, peace, and endless blessings tho nindipovali. Nuvvu korukunna prathi dream nijam avvali, nee face meedha smile eppudu alane undali.",
-      "Nanaa, life lo enni ups and downs vachina, elaanti situation vachina, nee cheyyi eppatiki vadhalanu. Nee happiness lo neetho navvuthanu, nee kastallo nee pakkana nilabadathanu. I promise, whatever happens, I'll always be with you. ❤️",
-      "I give you love, support, and care, and I hope to receive the same love, support, care, and understanding from you. I promise to take care of you and our family with all my heart and love. ❤️ Together, let's achieve our dreams, grow, succeed, and build a beautiful future.",
-      "Bava, I'll be yours forever. Will you be mine forever? 🥹❤️",
-      "One promise from me: No matter how difficult life gets, I'll never leave your hand. I want You for my entire life."
+      "You are one of the most special people in my life. May this birthday mark the beginning of a beautiful year filled with new opportunities, wonderful experiences, and countless achievements. May you reach greater heights, fulfill all your dreams, overcome every challenge, and find happiness in everything you do. Wishing you nothing but the best today and always. Stay happy, stay blessed, and keep smiling!"
     ],
-    emphasizedParagraphs: [4],
-    closing: "Love you so much, Nanaa! 🫂❤️ Once again, Happy Birthday, my love! May all your wishes come true. ❤️",
+    emphasizedParagraphs: [],
+    closing: "Once again Happy Birthday Bava Garu...! ❤️",
     signature: ""
   },
 
